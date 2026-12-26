@@ -3,1329 +3,1222 @@
 # This file is distributed under the same license as the gnome-games package.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
 # Elxan İsmayılov <elxan.i@gmail.com>, 2006
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-games.HEAD\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"chess&keywords=I18N+L10N&component=General\n"
-"POT-Creation-Date: 2017-09-11 01:54+0000\n"
-"PO-Revision-Date: 2004-02-22 19:48+0200\n"
-"Last-Translator: Elxan İsmayılov <elxan.i@gmail.com>\n"
-"Language-Team: Azerbaijani Turkish <translation-team-az@lists.sourceforge."
-"net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-chess/issues/\n"
+"POT-Creation-Date: 2025-10-01 22:09+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/gnome-chess.appdata.xml.in:7
-#, fuzzy
-msgid "GNOME Chess"
-msgstr "Şahmat taxtası"
-
-#: data/gnome-chess.appdata.xml.in:8 data/gnome-chess.desktop.in:5
-#, fuzzy
-msgid "Play the classic two-player board game of chess"
-msgstr "Kazino kart oyunu Blackjack oyna"
-
-#: data/gnome-chess.appdata.xml.in:10
-msgid ""
-"GNOME Chess is a simple chess game. You can play against your computer at "
-"three different difficulty levels, or against a friend at your computer."
-msgstr ""
-
-#: data/gnome-chess.appdata.xml.in:14
-msgid ""
-"Computer chess enthusiasts will appreciate GNOME Chess’s compatibility with "
-"nearly all modern computer chess engines, and its ability to detect several "
-"popular engines automatically if installed."
-msgstr ""
-
-#: data/gnome-chess.appdata.xml.in:39
-msgid "The GNOME Project"
-msgstr ""
-
-#: data/gnome-chess.desktop.in:3 data/gnome-chess.ui:21
-#: src/gnome-chess.vala:2193 src/gnome-chess.vala:2536
-#, fuzzy
+#: data/org.gnome.Chess.desktop.in:2 data/chess-window.ui:52 src/gnome-chess.vala:1209 src/gnome-chess.vala:1538
 msgid "Chess"
-msgstr "Şahmat taxtası"
+msgstr "Şahmat"
 
-#: data/gnome-chess.desktop.in:4
-#, fuzzy
+#: data/org.gnome.Chess.desktop.in:3
 msgid "Chess Game"
-msgstr "Oyunu həll et"
+msgstr "Şahmat oyunu"
+
+#: data/org.gnome.Chess.desktop.in:4 data/org.gnome.Chess.metainfo.xml.in:8
+msgid "Play the classic two-player board game of chess"
+msgstr "İki nəfərlik klassik şahmat lövhə oyununu oyna"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/gnome-chess.desktop.in:7
+#: data/org.gnome.Chess.desktop.in:6
 msgid "game;strategy;"
-msgstr ""
+msgstr "oyun;strategiya;şahmat;game;strategy;"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/gnome-chess.desktop.in:15
-#, fuzzy
-msgid "gnome-chess"
-msgstr "cırtdanlar"
-
-#: data/gnome-chess.ui:27
-#, fuzzy
-msgid "_New Game"
-msgstr "Yeni Oyun"
-
-#: data/gnome-chess.ui:40
-msgid "Undo your most recent move"
-msgstr ""
-
-#: data/gnome-chess.ui:75
-#, fuzzy
-msgid "Resign to your opponent"
-msgstr "Kompüter rəqib sayı"
-
-#: data/gnome-chess.ui:96
-msgid "Save the current game"
-msgstr "Hazırkı oyunu qeyd et"
-
-#: data/gnome-chess.ui:117
-#, fuzzy
-msgid "Open a saved game"
-msgstr "Qeyd edilmiş oyunu yüklə"
-
-#. Tooltip on the show first move (i.e. game start) navigation button
-#: data/gnome-chess.ui:168
-msgid "Rewind to the game start"
-msgstr "Oyunun başlanğıcına get"
-
-#. Tooltip on the show previous move navigation button
-#: data/gnome-chess.ui:195
-msgid "Show the previous move"
-msgstr "Bir əvvəlki gedişi göstər"
-
-#. Tooltip on the show next move navigation button
-#: data/gnome-chess.ui:222
-msgid "Show the next move"
-msgstr "Bir sonrakı gedişi göstər"
-
-#. Tooltip on the show current move navigation button
-#: data/gnome-chess.ui:249
-msgid "Show the current move"
-msgstr "Hazırkı gedişi göstər"
-
-#. Title for preferences dialog
-#: data/menu.ui:7 data/preferences.ui:226
-msgid "Preferences"
-msgstr "Qurğular"
-
-#: data/menu.ui:13
-#, fuzzy
-msgid "Help"
-msgstr "Yardım"
-
-#: data/menu.ui:18
-msgid "About"
-msgstr ""
-
-#: data/menu.ui:22
-msgid "Quit"
-msgstr ""
-
-#: data/org.gnome.chess.gschema.xml:38
+#: data/org.gnome.Chess.gschema.xml:38
 msgid "The width of the window"
 msgstr "Pəncərənin eni"
 
-#: data/org.gnome.chess.gschema.xml:39
-#, fuzzy
+#: data/org.gnome.Chess.gschema.xml:39
 msgid "The width of the main window in pixels."
-msgstr "Əsas pəncərənin eni."
+msgstr "Əsas pəncərənin piksellərlə eni."
 
-#: data/org.gnome.chess.gschema.xml:43
+#: data/org.gnome.Chess.gschema.xml:43
 msgid "The height of the window"
 msgstr "Pəncərənin hündürlüyü"
 
-#: data/org.gnome.chess.gschema.xml:44
-#, fuzzy
+#: data/org.gnome.Chess.gschema.xml:44
 msgid "The height of the main window in pixels."
-msgstr "Əsas pəncərənin hündürlüyü."
+msgstr "Əsas pəncərənin piksellərlə hündürlüyü."
 
-#: data/org.gnome.chess.gschema.xml:48 data/org.gnome.chess.gschema.xml:49
+#: data/org.gnome.Chess.gschema.xml:48 data/org.gnome.Chess.gschema.xml:49
 msgid "A flag to enable maximized mode"
-msgstr ""
+msgstr "Böyüdülmüş rejimi aktivləşdirən bayraq"
 
-#: data/org.gnome.chess.gschema.xml:53 data/org.gnome.chess.gschema.xml:54
-#, fuzzy
+#: data/org.gnome.Chess.gschema.xml:53 data/org.gnome.Chess.gschema.xml:54
 msgid "The piece theme to use"
-msgstr "İşlədiləcək oyun faylı"
+msgstr "İstifadə olunacaq fiqur mövzusu"
 
-#: data/org.gnome.chess.gschema.xml:58 data/org.gnome.chess.gschema.xml:59
-msgid "A flag to enable move hints"
-msgstr ""
-
-#: data/org.gnome.chess.gschema.xml:63 data/org.gnome.chess.gschema.xml:64
+#: data/org.gnome.Chess.gschema.xml:58 data/org.gnome.Chess.gschema.xml:59
 msgid "A flag to enable board numbering"
-msgstr ""
+msgstr "Lövhə nömrələməsini aktivləşdirən bayraq"
 
-#: data/org.gnome.chess.gschema.xml:68 data/org.gnome.chess.gschema.xml:69
+#: data/org.gnome.Chess.gschema.xml:63 data/org.gnome.Chess.gschema.xml:64
 msgid "The directory to open the save game dialog in"
-msgstr ""
+msgstr "Oyunu saxlama pəncərəsinin açılacağı kataloq"
 
-#: data/org.gnome.chess.gschema.xml:73 data/org.gnome.chess.gschema.xml:74
+#: data/org.gnome.Chess.gschema.xml:68 data/org.gnome.Chess.gschema.xml:69
 msgid "The directory to open the load game dialog in"
-msgstr ""
+msgstr "Oyunu yükləmə pəncərəsinin açılacağı kataloq"
 
-#: data/org.gnome.chess.gschema.xml:78 data/org.gnome.chess.gschema.xml:79
-#, fuzzy
+#: data/org.gnome.Chess.gschema.xml:73 data/org.gnome.Chess.gschema.xml:74
 msgid "The format to display moves in"
-msgstr "dört kərpic"
+msgstr "Gedişlərin göstərilmə formatı"
 
-#: data/org.gnome.chess.gschema.xml:83 data/org.gnome.chess.gschema.xml:84
+#: data/org.gnome.Chess.gschema.xml:78 data/org.gnome.Chess.gschema.xml:79
 msgid "The side of the board that is in the foreground"
-msgstr ""
+msgstr "Lövhənin ön tərəfdə olan rəngi"
 
-#: data/org.gnome.chess.gschema.xml:88 data/org.gnome.chess.gschema.xml:89
+#: data/org.gnome.Chess.gschema.xml:83 data/org.gnome.Chess.gschema.xml:84
 msgid "The duration of a game in seconds (0 for no limit)"
-msgstr ""
+msgstr "Oyunun saniyə ilə müddəti (0 – məhdudiyyətsiz)"
 
-#: data/org.gnome.chess.gschema.xml:93 data/org.gnome.chess.gschema.xml:94
+#: data/org.gnome.Chess.gschema.xml:88 data/org.gnome.Chess.gschema.xml:89
 msgid "The type of clock (simple/fischer/bronstein)"
-msgstr ""
+msgstr "Saatın növü (simple/fischer/bronstein)"
 
-#: data/org.gnome.chess.gschema.xml:98 data/org.gnome.chess.gschema.xml:99
+#: data/org.gnome.Chess.gschema.xml:93 data/org.gnome.Chess.gschema.xml:94
 msgid "The timer increment set corresponding to clock type (1 second minimum)"
-msgstr ""
+msgstr "Saatın növünə uyğun taymer artımı (ən azı 1 saniyə)"
 
-#: data/org.gnome.chess.gschema.xml:103 data/org.gnome.chess.gschema.xml:104
-#, fuzzy
+#: data/org.gnome.Chess.gschema.xml:98 data/org.gnome.Chess.gschema.xml:99
 msgid "The board side to play as"
-msgstr "Lövhə böyüklüyü"
+msgstr "Oyunçunun oynayacağı tərəf"
 
-#: data/org.gnome.chess.gschema.xml:108
+#: data/org.gnome.Chess.gschema.xml:103
 msgid "The last side the player played as"
-msgstr ""
+msgstr "Oyunçunun son dəfə oynadığı tərəf"
 
-#: data/org.gnome.chess.gschema.xml:109
-msgid ""
-"This is needed when play-as is set to alternate. This should only be set to "
-"black or white."
-msgstr ""
+#: data/org.gnome.Chess.gschema.xml:104
+msgid "This is needed when play-as is set to alternate. This should only be set to black or white."
+msgstr "play-as açarı alternate təyin ediləndə bu lazımdır. Yalnız black və ya white ola bilər."
 
-#: data/org.gnome.chess.gschema.xml:113
+#: data/org.gnome.Chess.gschema.xml:108
 msgid "The opponent player"
-msgstr ""
+msgstr "Rəqib oyunçu"
 
-#: data/org.gnome.chess.gschema.xml:114
-msgid ""
-"Can be 'human' (play against another human player), '' (use the first "
-"available chess engine) or the name of a specific engine to play against"
-msgstr ""
+#: data/org.gnome.Chess.gschema.xml:109
+msgid "Can be 'human' (play against another human player), '' (use the first available chess engine) or the name of a specific engine to play against"
+msgstr "“human” (başqa insana qarşı), boş (birinci tapılan şahmat mühərriki) və ya konkret mühərrikin adı ola bilər"
 
-#: data/org.gnome.chess.gschema.xml:118 data/org.gnome.chess.gschema.xml:119
+#: data/org.gnome.Chess.gschema.xml:113 data/org.gnome.Chess.gschema.xml:114
 msgid "Difficulty of the opponent chess engine"
-msgstr ""
+msgstr "Rəqib şahmat mühərrikinin çətinliyi"
 
-#. Preferences dialog: Combo box entry for time limit
-#. Preferences dialog: Combo box entry for timer increment
-#: data/preferences.ui:13 data/preferences.ui:35
-msgctxt "custom_duration_units"
-msgid "minutes"
-msgstr ""
+#: data/org.gnome.Chess.metainfo.xml.in:7
+msgid "GNOME Chess"
+msgstr "GNOME Şahmat"
 
-#. Preferences dialog: Combo box entry for time limit
-#: data/preferences.ui:17
-msgctxt "custom_duration_units"
-msgid "hours"
-msgstr ""
+#: data/org.gnome.Chess.metainfo.xml.in:10
+msgid "GNOME Chess is a simple chess game. You can play against your computer at three different difficulty levels, or against a friend at your computer."
+msgstr "GNOME Şahmat sadə şahmat oyunudur. Kompüterə qarşı üç çətinlik səviyyəsində və ya yanınızdakı dostunuza qarşı oynaya bilərsiniz."
 
-#. Preferences dialog: Combo box entry for timer increment
-#: data/preferences.ui:31
-#, fuzzy
-msgctxt "custom_duration_units"
-msgid "seconds"
-msgstr "Mənim ikinci günüm"
+#: data/org.gnome.Chess.metainfo.xml.in:14
+msgid "Computer chess enthusiasts will appreciate GNOME Chess’s compatibility with nearly all modern computer chess engines, and its ability to detect several popular engines automatically if installed."
+msgstr "Kompüter şahmatı həvəskarlarının xoşuna gələcək ki, GNOME Şahmat müasir şahmat mühərriklərinin demək olar hamısı ilə uyğundur və quraşdırılmış məşhur mühərrikləri avtomatik aşkarlayır."
 
-#. Preferences dialog: Combo box entry for clock type
-#: data/preferences.ui:49
-msgctxt "custom_duration_units"
-msgid "Simple"
-msgstr ""
+#: data/org.gnome.Chess.metainfo.xml.in:77
+msgid "The GNOME Project"
+msgstr "GNOME layihəsi"
 
-#. Preferences dialog: Combo box entry for time limit. Fischer is a proper name.
-#: data/preferences.ui:53
-msgctxt "custom_duration_units"
-msgid "Fischer"
-msgstr ""
+#: data/chess-window.ui:7
+msgid "_New Game…"
+msgstr "_Yeni oyun…"
 
-#. Preferences dialog: Combo box entry for time limit. Bronstein is a proper name.
-#: data/preferences.ui:57
-msgctxt "custom_duration_units"
-msgid "Bronstein"
-msgstr ""
+#: data/chess-window.ui:11
+msgid "_Open Game…"
+msgstr "Oyun _aç…"
 
-#. Preferences Dialog: Combo box entry for easy game difficulty
-#: data/preferences.ui:71
-#, fuzzy
-msgctxt "difficulty"
-msgid "Easy"
-msgstr "Asan"
+#: data/chess-window.ui:15
+msgid "_Save Game"
+msgstr "Oyunu _saxla"
 
-#. Preferences Dialog: Combo box entry for normal game difficulty
-#: data/preferences.ui:75
-#, fuzzy
-msgctxt "difficulty"
-msgid "Normal"
-msgstr "Soğulcan rəngi:"
+#: data/chess-window.ui:19
+msgid "_Save Game As…"
+msgstr "Oyunu _fərqli saxla…"
 
-#. Preferences Dialog: Combo box entry for hard game difficulty
-#: data/preferences.ui:79
-msgctxt "difficulty"
-msgid "Hard"
-msgstr ""
+#: data/chess-window.ui:25
+msgid "_Resign Game"
+msgstr "_Təslim ol"
 
-#. Preferences Dialog: Combo box entry for no game timer
-#: data/preferences.ui:107
-msgid "No limit"
-msgstr ""
+#: data/chess-window.ui:31
+msgid "_Preferences"
+msgstr "_Seçimlər"
 
-#. Preferences Dialog: Combo box entry for game timer of five minutes
-#: data/preferences.ui:111
-msgid "Five minutes"
-msgstr ""
+#: data/chess-window.ui:37
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
 
-#. Preferences Dialog: Combo box entry for game timer of ten minutes
-#: data/preferences.ui:115
-msgid "Ten minutes"
-msgstr ""
+#: data/chess-window.ui:41
+msgid "_Help"
+msgstr "_Kömək"
 
-#. Preferences Dialog: Combo box entry for game timer of thirty minutes
-#: data/preferences.ui:119
-msgid "Thirty minutes"
-msgstr ""
+#: data/chess-window.ui:45
+msgid "_About Chess"
+msgstr "Şahmat _haqqında"
 
-#. Preferences Dialog: Combo box entry for game timer of one hour
-#: data/preferences.ui:123
-msgid "One hour"
-msgstr ""
+#: data/chess-window.ui:67
+msgid "Undo Move"
+msgstr "Gedişi geri qaytar"
 
-#. Preferences Dialog: Combo box entry for game timer of two hours
-#: data/preferences.ui:127
-msgid "Two hours"
-msgstr ""
+#: data/chess-window.ui:95
+msgid "Main Menu"
+msgstr "Əsas menyu"
 
-#. Preferences Dialog: Combo box entry for game timer of three hours
-#: data/preferences.ui:131
-msgid "Three hours"
-msgstr ""
+#. Tooltip on the show first move (i.e. game start) navigation button
+#: data/chess-window.ui:130
+msgid "Rewind to Game Start"
+msgstr "Oyunun əvvəlinə qayıt"
 
-#. Preferences Dialog: Combo box entry for custom game timer
-#: data/preferences.ui:135
-msgid "Custom"
-msgstr "Xüsusi"
+#. Tooltip on the show previous move navigation button
+#: data/chess-window.ui:146
+msgid "Show Previous Move"
+msgstr "Əvvəlki gedişi göstər"
 
-#. Preferences Dialog: Combo box entry for setting the notation type to human readable descriptions
-#: data/preferences.ui:149
-#, fuzzy
-msgctxt "chess-move-format"
-msgid "Human"
-msgstr "İnsan"
+#. Tooltip on the show next move navigation button
+#: data/chess-window.ui:162
+msgid "Show Next Move"
+msgstr "Növbəti gedişi göstər"
 
-#. Preferences Dialog: Combo box entry for setting the notation type to standard algebraic (SAN)
-#: data/preferences.ui:153
-msgctxt "chess-move-format"
-msgid "Standard Algebraic"
-msgstr ""
+#. Tooltip on the show current move navigation button
+#: data/chess-window.ui:178
+msgid "Show Current Move"
+msgstr "Cari gedişi göstər"
 
-#. Preferences Dialog: Combo box entry for setting the notation type to long figurine notation (FAN)
-#: data/preferences.ui:157
-msgctxt "chess-move-format"
-msgid "Figurine"
-msgstr ""
+#: data/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
 
-#. Preferences Dialog: Combo box entry for setting the notation type to long algebraic (LAN)
-#: data/preferences.ui:161
-msgctxt "chess-move-format"
-msgid "Long Algebraic"
-msgstr ""
+#: data/help-overlay.ui:15
+msgctxt "shortcut window"
+msgid "Start New Game"
+msgstr "Yeni oyun başlat"
 
-#. Preferences Dialog: Combo box entry for human opponent
-#: data/preferences.ui:175
-#, fuzzy
-msgctxt "chess-opponent"
-msgid "Human"
-msgstr "İnsan"
+#: data/help-overlay.ui:21
+msgctxt "shortcut window"
+msgid "Open Saved Game"
+msgstr "Saxlanılmış oyunu aç"
 
-#. Preferences Dialog: Combo box entry for setting the board orientation to the white side
-#: data/preferences.ui:189
-#, fuzzy
-msgctxt "chess-side"
-msgid "White Side"
-msgstr "Ağ"
+#: data/help-overlay.ui:27
+msgctxt "shortcut window"
+msgid "Pause Game"
+msgstr "Oyuna fasilə ver"
 
-#. Preferences Dialog: Combo box entry for setting the board orientation to the black side
-#: data/preferences.ui:193
-#, fuzzy
-msgctxt "chess-side"
-msgid "Black Side"
-msgstr "Qara"
+#: data/help-overlay.ui:33
+msgctxt "shortcut window"
+msgid "Save Game"
+msgstr "Oyunu saxla"
 
-#. Preferences Dialog: Combo box entry for setting the board orientation to the side the human player is on
-#: data/preferences.ui:197
-#, fuzzy
-msgctxt "chess-side"
-msgid "Human Side"
-msgstr "İnsan"
+#: data/help-overlay.ui:39
+msgctxt "shortcut window"
+msgid "Save Game As…"
+msgstr "Oyunu fərqli saxla…"
 
-#. Preferences Dialog: Combo box entry for setting the board orientation to the side the current active player is on
-#: data/preferences.ui:201
-#, fuzzy
-msgctxt "chess-side"
-msgid "Current Player"
-msgstr "İnsan Rəqiblər"
+#: data/help-overlay.ui:45
+msgctxt "shortcut window"
+msgid "Undo Move"
+msgstr "Gedişi geri qaytar"
 
-#. Preferences Dialog: Combo box entry for simple theme
-#: data/preferences.ui:215
-msgid "Simple"
-msgstr ""
+#: data/help-overlay.ui:51
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
 
-#. Preferences Dialog: Combo box entry for fancy theme
-#: data/preferences.ui:219
-msgid "Fancy"
-msgstr ""
+#: data/help-overlay.ui:57
+msgctxt "shortcut window"
+msgid "Open Main Menu"
+msgstr "Əsas menyunu aç"
 
-#. Preferences Dialog: Label before clock type (Fischer/Bronstein) combo box
-#: data/preferences.ui:259
-#, fuzzy
-msgid "_Clock type:"
-msgstr "Blok on"
+#: data/help-overlay.ui:64
+msgctxt "shortcut window"
+msgid "History"
+msgstr "Tarixçə"
 
-#. Preferences Dialog: Label before timer increment combo box
-#: data/preferences.ui:275
-msgid "Timer _increment:"
-msgstr ""
+#: data/help-overlay.ui:68
+msgctxt "shortcut window"
+msgid "Rewind to Game Start"
+msgstr "Oyunun əvvəlinə qayıt"
 
-#. Preferences Dialog: Label before player side (white/black) combo box
-#: data/preferences.ui:312
-#, fuzzy
-msgid "_Play as:"
-msgstr "Oynayır:"
+#: data/help-overlay.ui:74
+msgctxt "shortcut window"
+msgid "Show Previous Move"
+msgstr "Əvvəlki gedişi göstər"
 
-#. Preferences Dialog: Label before opposing player combo box
-#: data/preferences.ui:328
-#, fuzzy
-msgid "_Opposing player:"
-msgstr "_Oyunçular"
+#: data/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "Show Next Move"
+msgstr "Növbəti gedişi göstər"
 
-#. Preferences Dialog: Label before difficulty level combo box
-#: data/preferences.ui:344
-msgid "_Difficulty:"
-msgstr "_Çətinlik:"
+#: data/help-overlay.ui:86
+msgctxt "shortcut window"
+msgid "Show Last Move"
+msgstr "Son gedişi göstər"
 
-#. Preferences Dialog: Label before game timer settings
-#: data/preferences.ui:521
-msgid "_Time limit:"
-msgstr ""
+#: data/help-overlay.ui:93
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Kömək"
 
-#. Preferences dialog: Label to notify user that the settings are applied for the next game
-#: data/preferences.ui:576
-msgid "Changes will take effect for the next game."
-msgstr ""
+#: data/help-overlay.ui:97
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Köməyi göstər"
 
-#. Preferences Dialog: Tab title for game preferences
-#: data/preferences.ui:598
-msgid "_Game"
-msgstr "_Oyun"
+#: data/help-overlay.ui:103
+msgctxt "shortcut window"
+msgid "Show Keyboard Shortcuts"
+msgstr "Klaviatura qısayollarını göstər"
 
-#. Preferences Dialog: Label before board orientation combo box
-#: data/preferences.ui:619
-#, fuzzy
-msgid "Board _orientation:"
-msgstr "Lövhə böyüklüyü"
+#: data/new-game-dialog.ui:5
+msgid "New Game"
+msgstr "Yeni oyun"
 
-#. Preferences Dialog: Label before move format combo box
-#: data/preferences.ui:633
-#, fuzzy
-msgid "Move _format:"
-msgstr "Qalan Gediş:"
+#: data/new-game-dialog.ui:18 src/gnome-chess.vala:991
+msgid "_Cancel"
+msgstr "İ_mtina et"
 
-#. Preferences Dialog: Label before piece style combo box
-#: data/preferences.ui:649
-msgid "_Piece style:"
-msgstr ""
+#: data/new-game-dialog.ui:26
+msgid "_Start"
+msgstr "_Başlat"
 
-#. Preferences Dialog: Check box for selecting if board numbering is visible
-#: data/preferences.ui:730
-msgid "_Board numbering"
-msgstr ""
+#: data/new-game-dialog.ui:43
+msgid "_Opposing Player"
+msgstr "_Rəqib oyunçu"
 
-#. Preferences Dialog: Check box for selecting if move hints are visible
-#: data/preferences.ui:745
-#, fuzzy
-msgid "_Move hints"
-msgstr "Sağa hərəkət"
+#: data/new-game-dialog.ui:49
+msgid "_Play As"
+msgstr "_Oynanılan tərəf"
 
-#. Preferences Dialog: Title of appearance options tab
-#: data/preferences.ui:774
-#, fuzzy
-msgid "_Appearance"
-msgstr "Görünüş"
+#: data/new-game-dialog.ui:63
+msgid "_Difficulty"
+msgstr "_Çətinlik"
 
-#. Preferences Dialog: Combo box entry for playing as white
-#: data/preferences.ui:801
-#, fuzzy
-msgctxt "chess-player"
-msgid "White"
-msgstr "Ağ"
+#: data/new-game-dialog.ui:79
+msgid "Time Limit"
+msgstr "Vaxt məhdudiyyəti"
 
-#. Preferences Dialog: Combo box entry for playing as black
-#: data/preferences.ui:805
-#, fuzzy
-msgctxt "chess-player"
-msgid "Black"
-msgstr "Qara"
+#: data/new-game-dialog.ui:82
+msgid "_Use Time Limit"
+msgstr "_Vaxt məhdudiyyətindən istifadə et"
 
-#. Preferences Dialog: Combo box entry for alterning between black and white
-#: data/preferences.ui:809
-msgctxt "chess-player"
-msgid "Alternate"
-msgstr ""
+#: data/new-game-dialog.ui:94
+msgid "_Minutes Per Side"
+msgstr "Hər tərəf üçün _dəqiqə"
 
-#: data/promotion-type-selector.ui:7
+#: data/new-game-dialog.ui:115
+msgid "_Increment In Seconds"
+msgstr "Saniyə ilə _artım"
+
+#: data/new-game-dialog.ui:136
+msgid "Clock _Type"
+msgstr "Saatın _növü"
+
+#: data/preferences-dialog.ui:14
+msgid "_Board Orientation"
+msgstr "_Lövhənin istiqaməti"
+
+#: data/preferences-dialog.ui:28
+msgid "_Move Format"
+msgstr "_Gediş formatı"
+
+#: data/preferences-dialog.ui:42
+msgid "_Piece Style"
+msgstr "Fiqurların _üslubu"
+
+#: data/preferences-dialog.ui:56
+msgid "Board _Numbering"
+msgstr "Lövhə _nömrələməsi"
+
+#: data/promotion-type-selector.ui:5
 msgid "Select Promotion Type"
-msgstr ""
+msgstr "Çevrilmə növünü seçin"
 
-#: data/promotion-type-selector.ui:41
-#, fuzzy
+#: data/promotion-type-selector.ui:32
 msgid "_Queen"
-msgstr "qız"
+msgstr "_Vəzir"
 
-#: data/promotion-type-selector.ui:91
-#, fuzzy
+#: data/promotion-type-selector.ui:63
 msgid "_Knight"
-msgstr "səkkiz"
+msgstr "_At"
 
-#: data/promotion-type-selector.ui:141
+#: data/promotion-type-selector.ui:94
 msgid "_Rook"
-msgstr ""
+msgstr "_Top"
 
-#: data/promotion-type-selector.ui:191
+#: data/promotion-type-selector.ui:125
 msgid "_Bishop"
-msgstr ""
+msgstr "_Fil"
 
 #. Message when the game cannot be loaded due to an invalid move in the file.
 #: lib/chess-game.vala:106
 #, c-format
 msgid "Failed to load PGN: move %s is invalid."
-msgstr ""
+msgstr "PGN yükləmək mümkün olmadı: %s gedişi yararsızdır."
 
-#: lib/chess-pgn.vala:245 lib/chess-pgn.vala:251 lib/chess-pgn.vala:262
+#: lib/chess-pgn.vala:248 lib/chess-pgn.vala:253 lib/chess-pgn.vala:260
 #, c-format
 msgid "Invalid %s : %s in PGN, setting timer to infinity."
-msgstr ""
+msgstr "PGN-də yararsız %s : %s, taymer sonsuz təyin edilir."
 
 #: lib/chess-pgn.vala:267
 #, c-format
 msgid "Invalid clock type in PGN: %s, using a simple clock."
-msgstr ""
+msgstr "PGN-də yararsız saat növü: %s, sadə saat istifadə olunur."
 
 #: lib/chess-pgn.vala:274
 #, c-format
 msgid "Invalid timer increment in PGN: %s, using a simple clock."
-msgstr ""
+msgstr "PGN-də yararsız taymer artımı: %s, sadə saat istifadə olunur."
 
-#: src/chess-view.vala:317
+#: src/chess-view.vala:326
 msgid "Paused"
 msgstr "Fasilədə"
 
-#. Help string for command line --version flag
-#: src/gnome-chess.vala:103
-msgid "Show release version"
-msgstr ""
-
-#. Info bar to indicate no chess engines are installed
-#: src/gnome-chess.vala:134
-msgid ""
-"No chess engine is installed. You will not be able to play against the "
-"computer."
-msgstr ""
-
-#. May print when started on the command line; a PGN is a saved game file.
-#: src/gnome-chess.vala:220
-msgid "GNOME Chess can only open one PGN at a time."
-msgstr ""
-
-#. Move History Combo: Go to the start of the game
-#: src/gnome-chess.vala:458
-msgid "Game Start"
-msgstr "Oyunu başla"
-
-#. Note there are no move formats for pieces taking kings and this is not allowed in Chess rules
-#. Human Move String: Description of a white pawn moving from %1$s to %2s, e.g. 'c2 to c4'
-#: src/gnome-chess.vala:886
-#, c-format
-msgid "White pawn moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white pawn at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:888
-#, c-format
-msgid "White pawn at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white pawn at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:890
-#, c-format
-msgid "White pawn at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white pawn at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:892
-#, c-format
-msgid "White pawn at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white pawn at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:894
-#, c-format
-msgid "White pawn at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white pawn at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:896
-#, c-format
-msgid "White pawn at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook moving from %1$s to %2$s, e.g. 'a1 to a5'
-#: src/gnome-chess.vala:898
-#, c-format
-msgid "White rook moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:900
-#, c-format
-msgid "White rook at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:902
-#, c-format
-msgid "White rook at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:904
-#, c-format
-msgid "White rook at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:906
-#, c-format
-msgid "White rook at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white rook at %1$s capturing a queen at %2$s"
-#: src/gnome-chess.vala:908
-#, c-format
-msgid "White rook at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight moving from %1$s to %2$s, e.g. 'b1 to c3'
-#: src/gnome-chess.vala:910
-#, c-format
-msgid "White knight moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:912
-#, c-format
-msgid "White knight at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:914
-#, c-format
-msgid "White knight at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:916
-#, c-format
-msgid "White knight at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:918
-#, c-format
-msgid "White knight at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white knight at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:920
-#, c-format
-msgid "White knight at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop moving from %1$s to %2$s, e.g. 'f1 to b5'
-#: src/gnome-chess.vala:922
-#, c-format
-msgid "White bishop moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:924
-#, c-format
-msgid "White bishop at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:926
-#, c-format
-msgid "White bishop at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:928
-#, c-format
-msgid "White bishop at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:930
-#, c-format
-msgid "White bishop at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white bishop at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:932
-#, c-format
-msgid "White bishop at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen moving from %1$s to %2$s, e.g. 'd1 to d4'
-#: src/gnome-chess.vala:934
-#, c-format
-msgid "White queen moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:936
-#, c-format
-msgid "White queen at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:938
-#, c-format
-msgid "White queen at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:940
-#, c-format
-msgid "White queen at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:942
-#, c-format
-msgid "White queen at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white queen at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:944
-#, c-format
-msgid "White queen at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king moving from %1$s to %2$s, e.g. 'e1 to f1'
-#: src/gnome-chess.vala:946
-#, c-format
-msgid "White king moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:948
-#, c-format
-msgid "White king at %1$s takes the black pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:950
-#, c-format
-msgid "White king at %1$s takes the black rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:952
-#, c-format
-msgid "White king at %1$s takes the black knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:954
-#, c-format
-msgid "White king at %1$s takes the black bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a white king at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:956
-#, c-format
-msgid "White king at %1$s takes the black queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn moving from %1$s to %2$s, e.g. 'c8 to c6'
-#: src/gnome-chess.vala:958
-#, c-format
-msgid "Black pawn moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:960
-#, c-format
-msgid "Black pawn at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:962
-#, c-format
-msgid "Black pawn at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:964
-#, c-format
-msgid "Black pawn at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:966
-#, c-format
-msgid "Black pawn at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black pawn at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:968
-#, c-format
-msgid "Black pawn at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook moving from %1$s to %2$s, e.g. 'a8 to a4'
-#: src/gnome-chess.vala:970
-#, c-format
-msgid "Black rook moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:972
-#, c-format
-msgid "Black rook at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:974
-#, c-format
-msgid "Black rook at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:976
-#, c-format
-msgid "Black rook at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:978
-#, c-format
-msgid "Black rook at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black rook at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:980
-#, c-format
-msgid "Black rook at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight moving from %1$s to %2$s, e.g. 'b8 to c6'
-#: src/gnome-chess.vala:982
-#, c-format
-msgid "Black knight moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:984
-#, c-format
-msgid "Black knight at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:986
-#, c-format
-msgid "Black knight at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:988
-#, c-format
-msgid "Black knight at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:990
-#, c-format
-msgid "Black knight at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black knight at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:992
-#, c-format
-msgid "Black knight at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop moving from %1$s to %2$s, e.g. 'f8 to b3'
-#: src/gnome-chess.vala:994
-#, c-format
-msgid "Black bishop moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:996
-#, c-format
-msgid "Black bishop at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:998
-#, c-format
-msgid "Black bishop at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:1000
-#, c-format
-msgid "Black bishop at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:1002
-#, c-format
-msgid "Black bishop at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black bishop at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:1004
-#, c-format
-msgid "Black bishop at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen moving from %1$s to %2$s, e.g. 'd8 to d5'
-#: src/gnome-chess.vala:1006
-#, c-format
-msgid "Black queen moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:1008
-#, c-format
-msgid "Black queen at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:1010
-#, c-format
-msgid "Black queen at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:1012
-#, c-format
-msgid "Black queen at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:1014
-#, c-format
-msgid "Black queen at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black queen at %1$s capturing a queen at %2$s
-#: src/gnome-chess.vala:1016
-#, c-format
-msgid "Black queen at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king moving from %1$s to %2$s, e.g. 'e8 to f8'
-#: src/gnome-chess.vala:1018
-#, c-format
-msgid "Black king moves from %1$s to %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king at %1$s capturing a pawn at %2$s
-#: src/gnome-chess.vala:1020
-#, c-format
-msgid "Black king at %1$s takes the white pawn at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king at %1$s capturing a rook at %2$s
-#: src/gnome-chess.vala:1022
-#, c-format
-msgid "Black king at %1$s takes the white rook at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king at %1$s capturing a knight at %2$s
-#: src/gnome-chess.vala:1024
-#, c-format
-msgid "Black king at %1$s takes the white knight at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king at %1$s capturing a bishop at %2$s
-#: src/gnome-chess.vala:1026
-#, c-format
-msgid "Black king at %1$s takes the white bishop at %2$s"
-msgstr ""
-
-#. Human Move String: Description of a black king at %1$s capturing a queen at %2$s"
-#: src/gnome-chess.vala:1028
-#, c-format
-msgid "Black king at %1$s takes the white queen at %2$s"
-msgstr ""
-
-#: src/gnome-chess.vala:1051
-msgid "White castles kingside"
-msgstr ""
-
-#: src/gnome-chess.vala:1055
-msgid "White castles queenside"
-msgstr ""
-
-#: src/gnome-chess.vala:1059
-msgid "Black castles kingside"
-msgstr ""
-
-#: src/gnome-chess.vala:1063
-msgid "Black castles queenside"
-msgstr ""
-
-#. Window title on a White human's turn if he is in check
-#: src/gnome-chess.vala:1202
-msgid "White is in Check"
-msgstr ""
-
-#. Window title on a Black human's turn if he is in check
-#: src/gnome-chess.vala:1205
-msgid "Black is in Check"
-msgstr ""
-
-#. Window title on White's turn if White is human
-#: src/gnome-chess.vala:1211
-#, fuzzy
-msgid "White to Move"
-msgstr "Şərgə getmək üçün düymə"
-
-#. Window title on White's turn if White is a computer
-#: src/gnome-chess.vala:1214
-msgid "White is Thinking…"
-msgstr ""
-
-#. Window title on Black's turn if Black is human
-#: src/gnome-chess.vala:1220
-#, fuzzy
-msgid "Black to Move"
-msgstr "Pis Gediş"
-
-#. Window title on Black's turn if Black is a computer
-#: src/gnome-chess.vala:1223
-msgid "Black is Thinking…"
-msgstr ""
-
-#: src/gnome-chess.vala:1238
-#, fuzzy
+#: src/chess-window.vala:96
 msgid "Unpause the game"
-msgstr "Oyuna fasilə ver"
+msgstr "Oyunu davam etdir"
 
-#: src/gnome-chess.vala:1244
-#, fuzzy
+#: src/chess-window.vala:101
 msgid "Pause the game"
 msgstr "Oyuna fasilə ver"
 
-#. Window title when the white player wins
-#: src/gnome-chess.vala:1267
-#, fuzzy
+#. Note there are no move formats for pieces taking kings and this is not allowed in Chess rules
+#. Human Move String: Description of a white pawn moving from %1$s to %2s, e.g. 'c2 to c4'
+#: src/chess-window.vala:294
+#, c-format
+msgid "White pawn moves from %1$s to %2$s"
+msgstr "Ağ piyada %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:296
+#, c-format
+msgid "White pawn at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:298
+#, c-format
+msgid "White pawn at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:300
+#, c-format
+msgid "White pawn at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:302
+#, c-format
+msgid "White pawn at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:304
+#, c-format
+msgid "White pawn at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a white rook moving from %1$s to %2$s, e.g. 'a1 to a5'
+#: src/chess-window.vala:306
+#, c-format
+msgid "White rook moves from %1$s to %2$s"
+msgstr "Ağ top %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white rook at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:308
+#, c-format
+msgid "White rook at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ top %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white rook at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:310
+#, c-format
+msgid "White rook at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ top %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white rook at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:312
+#, c-format
+msgid "White rook at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ top %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white rook at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:314
+#, c-format
+msgid "White rook at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ top %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white rook at %1$s capturing a queen at %2$s"
+#: src/chess-window.vala:316
+#, c-format
+msgid "White rook at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ top %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a white knight moving from %1$s to %2$s, e.g. 'b1 to c3'
+#: src/chess-window.vala:318
+#, c-format
+msgid "White knight moves from %1$s to %2$s"
+msgstr "Ağ at %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white knight at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:320
+#, c-format
+msgid "White knight at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ at %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white knight at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:322
+#, c-format
+msgid "White knight at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ at %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white knight at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:324
+#, c-format
+msgid "White knight at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ at %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white knight at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:326
+#, c-format
+msgid "White knight at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ at %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white knight at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:328
+#, c-format
+msgid "White knight at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ at %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a white bishop moving from %1$s to %2$s, e.g. 'f1 to b5'
+#: src/chess-window.vala:330
+#, c-format
+msgid "White bishop moves from %1$s to %2$s"
+msgstr "Ağ fil %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white bishop at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:332
+#, c-format
+msgid "White bishop at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ fil %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white bishop at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:334
+#, c-format
+msgid "White bishop at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ fil %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white bishop at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:336
+#, c-format
+msgid "White bishop at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ fil %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white bishop at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:338
+#, c-format
+msgid "White bishop at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ fil %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white bishop at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:340
+#, c-format
+msgid "White bishop at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ fil %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a white queen moving from %1$s to %2$s, e.g. 'd1 to d4'
+#: src/chess-window.vala:342
+#, c-format
+msgid "White queen moves from %1$s to %2$s"
+msgstr "Ağ vəzir %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white queen at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:344
+#, c-format
+msgid "White queen at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ vəzir %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white queen at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:346
+#, c-format
+msgid "White queen at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ vəzir %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white queen at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:348
+#, c-format
+msgid "White queen at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ vəzir %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white queen at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:350
+#, c-format
+msgid "White queen at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ vəzir %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white queen at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:352
+#, c-format
+msgid "White queen at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ vəzir %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a white king moving from %1$s to %2$s, e.g. 'e1 to f1'
+#: src/chess-window.vala:354
+#, c-format
+msgid "White king moves from %1$s to %2$s"
+msgstr "Ağ şah %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a white king at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:356
+#, c-format
+msgid "White king at %1$s takes the black pawn at %2$s"
+msgstr "%1$s xanasındakı ağ şah %2$s xanasındakı qara piyadanı alır"
+
+#. Human Move String: Description of a white king at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:358
+#, c-format
+msgid "White king at %1$s takes the black rook at %2$s"
+msgstr "%1$s xanasındakı ağ şah %2$s xanasındakı qara topu alır"
+
+#. Human Move String: Description of a white king at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:360
+#, c-format
+msgid "White king at %1$s takes the black knight at %2$s"
+msgstr "%1$s xanasındakı ağ şah %2$s xanasındakı qara atı alır"
+
+#. Human Move String: Description of a white king at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:362
+#, c-format
+msgid "White king at %1$s takes the black bishop at %2$s"
+msgstr "%1$s xanasındakı ağ şah %2$s xanasındakı qara fili alır"
+
+#. Human Move String: Description of a white king at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:364
+#, c-format
+msgid "White king at %1$s takes the black queen at %2$s"
+msgstr "%1$s xanasındakı ağ şah %2$s xanasındakı qara vəziri alır"
+
+#. Human Move String: Description of a black pawn moving from %1$s to %2$s, e.g. 'c8 to c6'
+#: src/chess-window.vala:366
+#, c-format
+msgid "Black pawn moves from %1$s to %2$s"
+msgstr "Qara piyada %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:368
+#, c-format
+msgid "Black pawn at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:370
+#, c-format
+msgid "Black pawn at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:372
+#, c-format
+msgid "Black pawn at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:374
+#, c-format
+msgid "Black pawn at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:376
+#, c-format
+msgid "Black pawn at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ vəziri alır"
+
+#. Human Move String: Description of a black rook moving from %1$s to %2$s, e.g. 'a8 to a4'
+#: src/chess-window.vala:378
+#, c-format
+msgid "Black rook moves from %1$s to %2$s"
+msgstr "Qara top %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black rook at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:380
+#, c-format
+msgid "Black rook at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara top %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black rook at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:382
+#, c-format
+msgid "Black rook at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara top %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black rook at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:384
+#, c-format
+msgid "Black rook at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara top %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black rook at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:386
+#, c-format
+msgid "Black rook at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara top %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black rook at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:388
+#, c-format
+msgid "Black rook at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara top %2$s xanasındakı ağ vəziri alır"
+
+#. Human Move String: Description of a black knight moving from %1$s to %2$s, e.g. 'b8 to c6'
+#: src/chess-window.vala:390
+#, c-format
+msgid "Black knight moves from %1$s to %2$s"
+msgstr "Qara at %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black knight at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:392
+#, c-format
+msgid "Black knight at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara at %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black knight at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:394
+#, c-format
+msgid "Black knight at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara at %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black knight at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:396
+#, c-format
+msgid "Black knight at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara at %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black knight at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:398
+#, c-format
+msgid "Black knight at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara at %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black knight at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:400
+#, c-format
+msgid "Black knight at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara at %2$s xanasındakı ağ vəziri alır"
+
+#. Human Move String: Description of a black bishop moving from %1$s to %2$s, e.g. 'f8 to b3'
+#: src/chess-window.vala:402
+#, c-format
+msgid "Black bishop moves from %1$s to %2$s"
+msgstr "Qara fil %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black bishop at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:404
+#, c-format
+msgid "Black bishop at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara fil %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black bishop at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:406
+#, c-format
+msgid "Black bishop at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara fil %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black bishop at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:408
+#, c-format
+msgid "Black bishop at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara fil %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black bishop at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:410
+#, c-format
+msgid "Black bishop at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara fil %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black bishop at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:412
+#, c-format
+msgid "Black bishop at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara fil %2$s xanasındakı ağ vəziri alır"
+
+#. Human Move String: Description of a black queen moving from %1$s to %2$s, e.g. 'd8 to d5'
+#: src/chess-window.vala:414
+#, c-format
+msgid "Black queen moves from %1$s to %2$s"
+msgstr "Qara vəzir %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black queen at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:416
+#, c-format
+msgid "Black queen at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara vəzir %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black queen at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:418
+#, c-format
+msgid "Black queen at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara vəzir %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black queen at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:420
+#, c-format
+msgid "Black queen at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara vəzir %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black queen at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:422
+#, c-format
+msgid "Black queen at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara vəzir %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black queen at %1$s capturing a queen at %2$s
+#: src/chess-window.vala:424
+#, c-format
+msgid "Black queen at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara vəzir %2$s xanasındakı ağ vəziri alır"
+
+#. Human Move String: Description of a black king moving from %1$s to %2$s, e.g. 'e8 to f8'
+#: src/chess-window.vala:426
+#, c-format
+msgid "Black king moves from %1$s to %2$s"
+msgstr "Qara şah %1$s xanasından %2$s xanasına gedir"
+
+#. Human Move String: Description of a black king at %1$s capturing a pawn at %2$s
+#: src/chess-window.vala:428
+#, c-format
+msgid "Black king at %1$s takes the white pawn at %2$s"
+msgstr "%1$s xanasındakı qara şah %2$s xanasındakı ağ piyadanı alır"
+
+#. Human Move String: Description of a black king at %1$s capturing a rook at %2$s
+#: src/chess-window.vala:430
+#, c-format
+msgid "Black king at %1$s takes the white rook at %2$s"
+msgstr "%1$s xanasındakı qara şah %2$s xanasındakı ağ topu alır"
+
+#. Human Move String: Description of a black king at %1$s capturing a knight at %2$s
+#: src/chess-window.vala:432
+#, c-format
+msgid "Black king at %1$s takes the white knight at %2$s"
+msgstr "%1$s xanasındakı qara şah %2$s xanasındakı ağ atı alır"
+
+#. Human Move String: Description of a black king at %1$s capturing a bishop at %2$s
+#: src/chess-window.vala:434
+#, c-format
+msgid "Black king at %1$s takes the white bishop at %2$s"
+msgstr "%1$s xanasındakı qara şah %2$s xanasındakı ağ fili alır"
+
+#. Human Move String: Description of a black king at %1$s capturing a queen at %2$s"
+#: src/chess-window.vala:436
+#, c-format
+msgid "Black king at %1$s takes the white queen at %2$s"
+msgstr "%1$s xanasındakı qara şah %2$s xanasındakı ağ vəziri alır"
+
+#: src/chess-window.vala:445
+msgid "White castles kingside"
+msgstr "Ağlar şah cinahına rokirovka edir"
+
+#: src/chess-window.vala:447
+msgid "White castles queenside"
+msgstr "Ağlar vəzir cinahına rokirovka edir"
+
+#: src/chess-window.vala:449
+msgid "Black castles kingside"
+msgstr "Qaralar şah cinahına rokirovka edir"
+
+#: src/chess-window.vala:451
+msgid "Black castles queenside"
+msgstr "Qaralar vəzir cinahına rokirovka edir"
+
+#. Human Move String: Description of a white pawn at %1$s capturing a pawn at %2$s en passant
+#: src/chess-window.vala:473
+#, c-format
+msgid "White pawn at %1$s takes the black pawn at %2$s en passant"
+msgstr "%1$s xanasındakı ağ piyada %2$s xanasındakı qara piyadanı keçidsiz (en passant) alır"
+
+#. Human Move String: Description of a black pawn at %1$s capturing a pawn at %2$s en passant
+#: src/chess-window.vala:477
+#, c-format
+msgid "Black pawn at %1$s takes white pawn at %2$s en passant"
+msgstr "%1$s xanasındakı qara piyada %2$s xanasındakı ağ piyadanı keçidsiz (en passant) alır"
+
+#: src/chess-window.vala:505
+msgid "Game Start"
+msgstr "Oyunun başlanğıcı"
+
+#. Help string for command line --version flag
+#: src/gnome-chess.vala:102
+msgid "Show release version"
+msgstr "Buraxılış versiyasını göstər"
+
+#. May print when started on the command line; a PGN is a saved game file.
+#: src/gnome-chess.vala:197
+msgid "GNOME Chess can only open one PGN at a time."
+msgstr "GNOME Şahmat eyni vaxtda yalnız bir PGN aça bilər."
+
+#. Warning at start of game when no chess engine is installed.
+#: src/gnome-chess.vala:462
+msgid "No chess engine is installed. You will not be able to play against the computer."
+msgstr "Heç bir şahmat mühərriki quraşdırılmayıb. Kompüterə qarşı oynaya bilməyəcəksiniz."
+
+#. Game status on White's turn when in check
+#: src/gnome-chess.vala:820
+msgid "White is in Check"
+msgstr "Ağlara şah elan edilib"
+
+#. Game status on Black's turn when in check
+#: src/gnome-chess.vala:823
+msgid "Black is in Check"
+msgstr "Qaralara şah elan edilib"
+
+#. Game status on White's turn if White is human
+#: src/gnome-chess.vala:829
+msgid "White to Move"
+msgstr "Gediş ağlarındır"
+
+#. Game status on White's turn if White is a computer
+#: src/gnome-chess.vala:832
+msgid "White is Thinking…"
+msgstr "Ağlar düşünür…"
+
+#. Game status on Black's turn if Black is human
+#: src/gnome-chess.vala:838
+msgid "Black to Move"
+msgstr "Gediş qaralarındır"
+
+#. Game status on Black's turn if Black is a computer
+#: src/gnome-chess.vala:841
+msgid "Black is Thinking…"
+msgstr "Qaralar düşünür…"
+
+#. Game status when Black captures White's pawn en passant
+#: src/gnome-chess.vala:852
+msgid "Black captured White's pawn <span font_style='italic'>en passant</span>."
+msgstr "Qaralar ağların piyadasını <span font_style='italic'>en passant</span> aldı."
+
+#. Game status when White captures Black's pawn en passant
+#: src/gnome-chess.vala:855
+msgid "White captured Black's pawn <span font_style='italic'>en passant</span>."
+msgstr "Ağlar qaraların piyadasını <span font_style='italic'>en passant</span> aldı."
+
+#. Game status when the white player wins
+#: src/gnome-chess.vala:873
 msgid "White Wins"
-msgstr "Ağ"
+msgstr "Ağlar qalib gəldi"
 
-#. Window title when the black player wins
-#: src/gnome-chess.vala:1272
-#, fuzzy
+#. Game status when the black player wins
+#: src/gnome-chess.vala:878
 msgid "Black Wins"
-msgstr "Qara"
+msgstr "Qaralar qalib gəldi"
 
-#. Window title when the game is drawn
-#: src/gnome-chess.vala:1277
-#, fuzzy
+#. Game status when the game is drawn
+#: src/gnome-chess.vala:883
 msgid "Game is Drawn"
-msgstr "Oyun heç-heçə başa çatdı."
+msgstr "Oyun heç-heçə bitdi"
 
-#.
-#. * Window title when something goes wrong with the engine...
-#. * or when the engine says something is wrong with us! Translators,
-#. * please test to make sure this does not get ellipsized -- you don't
-#. * have much room. Set your opponent to GNU Chess, set a time limit
-#. * because the pause button eats up some of your space, start a new game,
-#. * then run 'killall gnuchess' in a terminal.
-#.
-#: src/gnome-chess.vala:1289
-msgid "Oops! Something has gone wrong."
-msgstr ""
+#. Game status when something goes wrong with the engine.
+#: src/gnome-chess.vala:888
+msgid "Oops!"
+msgstr "Oy!"
 
-#. Window subtitle when Black is checkmated
-#: src/gnome-chess.vala:1302
+#. Game status when Black is checkmated
+#: src/gnome-chess.vala:901
 msgid "Black is in check and cannot move."
-msgstr ""
+msgstr "Qaralara şah elan edilib və gediş edə bilmirlər."
 
-#. Window subtitle when White is checkmated
-#: src/gnome-chess.vala:1305
+#. Game status when White is checkmated
+#: src/gnome-chess.vala:904
 msgid "White is in check and cannot move."
-msgstr ""
+msgstr "Ağlara şah elan edilib və gediş edə bilmirlər."
 
-#. Window subtitle when the game terminates due to a stalemate
-#: src/gnome-chess.vala:1311
-msgid "Opponent cannot move."
-msgstr ""
+#. Game status when the game terminates due to a stalemate
+#: src/gnome-chess.vala:910
+msgid "Player cannot move."
+msgstr "Oyunçu gediş edə bilmir."
 
-#. Window subtitle when the game is drawn due to the fifty move rule
-#: src/gnome-chess.vala:1315
+#. Game status when the game is drawn due to the fifty move rule
+#: src/gnome-chess.vala:914
 msgid "No piece was taken or pawn moved in fifty moves."
-msgstr ""
+msgstr "Əlli gediş ərzində fiqur alınmadı və piyada gediş etmədi."
 
-#. Window subtitle when the game is drawn due to the 75 move rule
-#: src/gnome-chess.vala:1319
+#. Game status when the game is drawn due to the 75 move rule
+#: src/gnome-chess.vala:918
 msgid "No piece was taken or pawn moved in 75 moves."
-msgstr ""
+msgstr "75 gediş ərzində fiqur alınmadı və piyada gediş etmədi."
 
-#. Window subtitle when the game ends due to Black's clock stopping
-#: src/gnome-chess.vala:1324
+#. Game status when the game ends due to Black's clock stopping
+#: src/gnome-chess.vala:923
 msgid "Black has run out of time."
-msgstr ""
+msgstr "Qaraların vaxtı bitdi."
 
-#. Window subtitle when the game ends due to White's clock stopping
-#: src/gnome-chess.vala:1327
+#. Game status when the game ends due to White's clock stopping
+#: src/gnome-chess.vala:926
 msgid "White has run out of time."
-msgstr ""
+msgstr "Ağların vaxtı bitdi."
 
-#. Window subtitle when the game is drawn due to the three-fold-repetition rule
-#: src/gnome-chess.vala:1333
+#. Game status when the game is drawn due to the three-fold-repetition rule
+#: src/gnome-chess.vala:932
 msgid "The same board state has occurred three times."
-msgstr ""
+msgstr "Lövhədə eyni mövqe üç dəfə təkrarlandı."
 
-#. Window subtitle when the game is drawn due to the five-fold-repetition rule
-#: src/gnome-chess.vala:1337
+#. Game status when the game is drawn due to the five-fold-repetition rule
+#: src/gnome-chess.vala:936
 msgid "The same board state has occurred five times."
-msgstr ""
+msgstr "Lövhədə eyni mövqe beş dəfə təkrarlandı."
 
-#. Window subtitle when the game is drawn due to the insufficient material rule
-#: src/gnome-chess.vala:1341
+#. Game status when the game is drawn due to the insufficient material rule
+#: src/gnome-chess.vala:940
 msgid "Neither player can checkmate."
-msgstr ""
+msgstr "Heç bir oyunçu mat qoya bilməz."
 
-#. Window subtitle when the game ends due to the black player resigning
-#: src/gnome-chess.vala:1346
+#. Game status when the game ends due to the black player resigning
+#: src/gnome-chess.vala:945
 msgid "Black has resigned."
-msgstr ""
+msgstr "Qaralar təslim oldu."
 
-#. Window subtitle when the game ends due to the white player resigning
-#: src/gnome-chess.vala:1349
+#. Game status when the game ends due to the white player resigning
+#: src/gnome-chess.vala:948
 msgid "White has resigned."
-msgstr ""
+msgstr "Ağlar təslim oldu."
 
-#. Window subtitle when a game is abandoned
-#: src/gnome-chess.vala:1355
-#, fuzzy
+#. Game status when a game is abandoned
+#: src/gnome-chess.vala:954
 msgid "The game has been abandoned."
-msgstr "Oyun heç-heçə başa çatdı."
+msgstr "Oyun yarımçıq qoyuldu."
 
-#. Window subtitle when the game ends due to a player dying.
-#. * This is a PGN standard. GNOME Chess will never kill the user.
-#: src/gnome-chess.vala:1361
+#. Game status when the game ends due to a player dying during the game.
+#: src/gnome-chess.vala:959
 msgid "The game log says a player died!"
-msgstr ""
+msgstr "Oyun jurnalına görə bir oyunçu ölüb!"
 
-#. Window subtitle when something goes wrong with the engine...
-#. * or when the engine says something is wrong with us!
-#: src/gnome-chess.vala:1367
+#. Game status when something goes wrong with the engine.
+#: src/gnome-chess.vala:964
 msgid "The computer player is confused. The game cannot continue."
-msgstr ""
+msgstr "Kompüter oyunçu çaşıb. Oyun davam edə bilməz."
 
-#: src/gnome-chess.vala:1402 src/gnome-chess.vala:2310
-#: src/gnome-chess.vala:2393
-msgid "_Cancel"
-msgstr ""
+#: src/gnome-chess.vala:989
+msgid "Save Game?"
+msgstr "Oyun saxlanılsın?"
 
-#: src/gnome-chess.vala:1406
-#, fuzzy
-msgid "_Abandon game"
-msgstr "Oyuna fasilə ver"
+#: src/gnome-chess.vala:995
+msgid "_Abandon Game"
+msgstr "Oyunu yarımçıq _qoy"
 
-#: src/gnome-chess.vala:1407
-msgid "_Save game for later"
-msgstr ""
+#: src/gnome-chess.vala:996
+msgid "Save game for later"
+msgstr "Oyunu sonra üçün saxla"
 
-#: src/gnome-chess.vala:1411
-#, fuzzy
-msgid "_Discard game"
-msgstr "Kart oyunları:"
+#: src/gnome-chess.vala:1002
+msgid "_Discard Game"
+msgstr "Oyunu _ləğv et"
 
-#: src/gnome-chess.vala:1412
-#, fuzzy
-msgid "_Save game log"
-msgstr "Yeni Oyun"
+#: src/gnome-chess.vala:1003
+msgid "Save game log"
+msgstr "Oyun jurnalını saxla"
 
-#. Your very last chance to save
-#: src/gnome-chess.vala:1425
-msgid "_Discard"
-msgstr ""
-
-#: src/gnome-chess.vala:1425 src/gnome-chess.vala:2311
-msgid "_Save"
-msgstr ""
-
-#. Title of claim draw dialog
-#: src/gnome-chess.vala:1448
-#, fuzzy
+#: src/gnome-chess.vala:1037
 msgid "Would you like to claim a draw?"
-msgstr "Sığorta olmak istəyirsiniz?"
+msgstr "Heç-heçə tələb etmək istəyirsiniz?"
 
 #. Message in claim draw dialog when triggered by fifty-move rule
-#: src/gnome-chess.vala:1454
-msgid "Fifty moves have passed without a capture or pawn advancement."
-msgstr ""
+#: src/gnome-chess.vala:1043
+msgid "You may claim a draw because fifty moves have passed without a capture or pawn advancement. (The computer player may still choose to claim a draw even if you choose to keep playing.)"
+msgstr "Əlli gediş ərzində fiqur alınmadığı və piyada gediş etmədiyi üçün heç-heçə tələb edə bilərsiniz. (Oynamağa davam etsəniz belə, kompüter oyunçu heç-heçə tələb edə bilər.)"
 
 #. Message in claim draw dialog when triggered by three-fold repetition
-#: src/gnome-chess.vala:1459
-msgid "The current board position has occurred three times."
-msgstr ""
+#: src/gnome-chess.vala:1048
+msgid "You may claim a draw because the current board position has occurred three times. (The computer player may still choose to claim a draw even if you choose to keep playing.)"
+msgstr "Lövhədəki cari mövqe üç dəfə təkrarlandığı üçün heç-heçə tələb edə bilərsiniz. (Oynamağa davam etsəniz belə, kompüter oyunçu heç-heçə tələb edə bilər.)"
 
-#. Option in claim draw dialog
-#. Option on warning dialog when player clicks resign
-#: src/gnome-chess.vala:1466 src/gnome-chess.vala:1504
-#, fuzzy
+#: src/gnome-chess.vala:1055 src/gnome-chess.vala:1085
 msgid "_Keep Playing"
-msgstr "Plait"
+msgstr "Oynamağa _davam et"
 
-#. Option in claim draw dialog
-#: src/gnome-chess.vala:1468
+#: src/gnome-chess.vala:1056
 msgid "_Claim Draw"
-msgstr ""
+msgstr "_Heç-heçə tələb et"
 
-#: src/gnome-chess.vala:1486
-msgid "Save this game before starting a new one?"
-msgstr ""
+#: src/gnome-chess.vala:1072
+msgid "By starting a new game now, unsaved progress would be lost."
+msgstr "İndi yeni oyun başlatsanız, saxlanılmamış irəliləyiş itəcək."
 
-#. Title of warning dialog when player clicks Resign
-#: src/gnome-chess.vala:1499
-#, fuzzy
+#: src/gnome-chess.vala:1082
 msgid "Are you sure you want to resign?"
-msgstr "Onsuzda istifadədədir! Onu hara qoymaq istəyirsiniz?"
+msgstr "Təslim olmaq istədiyinizə əminsiniz?"
 
 #. Text on warning dialog when player clicks Resign
-#: src/gnome-chess.vala:1502
+#: src/gnome-chess.vala:1084
 msgid "This makes sense if you plan to save the game as a record of your loss."
-msgstr ""
+msgstr "Oyunu məğlubiyyətinizin qeydi kimi saxlamağı planlaşdırırsınızsa, bunun mənası var."
 
-#. Option on warning dialog when player clicks resign
-#: src/gnome-chess.vala:1506
-#, fuzzy
+#: src/gnome-chess.vala:1086
 msgid "_Resign"
-msgstr "_Sıfırla"
+msgstr "_Təslim ol"
 
-#. Preferences Dialog: Combo box entry for a custom game timer set in minutes
-#. Preferences Dialog: Combo box entry for a custom clock type set in minutes
-#: src/gnome-chess.vala:2019 src/gnome-chess.vala:2060
-msgid "minute"
-msgid_plural "minutes"
-msgstr[0] ""
-msgstr[1] ""
-
-#. Preferences Dialog: Combo box entry for a custom game timer set in hours
-#: src/gnome-chess.vala:2023
-msgid "hour"
-msgid_plural "hours"
-msgstr[0] ""
-msgstr[1] ""
-
-#. Preferences Dialog: Combo box entry for a custom clock type set in seconds
-#: src/gnome-chess.vala:2056
-#, fuzzy
-msgid "second"
-msgid_plural "seconds"
-msgstr[0] "Mənim ikinci günüm"
-msgstr[1] "Mənim ikinci günüm"
-
-#: src/gnome-chess.vala:2197
-msgid "A classic game of positional strategy"
-msgstr ""
-
-#: src/gnome-chess.vala:2200
+#: src/gnome-chess.vala:1215
 msgid "translator-credits"
-msgstr ""
-"Mətin Əmirov <metin@karegen.com>\n"
-"\n"
-"Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
-"<translation-team-az@lists.sourceforge.net>"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
 
-#: src/gnome-chess.vala:2213
+#: src/gnome-chess.vala:1255
+msgid "Error Loading PGN File"
+msgstr "PGN faylını yükləyərkən xəta"
+
+#: src/gnome-chess.vala:1256
 msgid "This does not look like a valid PGN game."
-msgstr ""
+msgstr "Bu, yararlı PGN oyununa oxşamır."
 
-#: src/gnome-chess.vala:2214 src/gnome-chess.vala:2227
+#: src/gnome-chess.vala:1257 src/gnome-chess.vala:1265 src/gnome-chess.vala:1357
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
-#: src/gnome-chess.vala:2297
-#, fuzzy
-msgid "Failed to save game"
-msgstr "Qeyd edilmiş oyunu yüklə"
+#: src/gnome-chess.vala:1264
+msgid "Invalid Move"
+msgstr "Yararsız gediş"
 
 #. Title of save game dialog
-#: src/gnome-chess.vala:2321
-#, fuzzy
+#: src/gnome-chess.vala:1288
 msgid "Save Chess Game"
-msgstr "Oyunu həll et"
+msgstr "Şahmat oyununu saxla"
 
 #. Default filename for the save game dialog
-#: src/gnome-chess.vala:2334
-#, fuzzy
+#: src/gnome-chess.vala:1312
 msgid "Untitled Chess Game"
-msgstr "Yeni oyun başlat"
+msgstr "Adsız şahmat oyunu"
 
 #. Save Game Dialog: Name of filter to show only PGN files
 #. Load Game Dialog: Name of filter to show only PGN files
-#: src/gnome-chess.vala:2339 src/gnome-chess.vala:2403
+#: src/gnome-chess.vala:1318 src/gnome-chess.vala:1410
 msgid "PGN files"
-msgstr ""
+msgstr "PGN faylları"
 
 #. Save Game Dialog: Name of filter to show all files
 #. Load Game Dialog: Name of filter to show all files
-#: src/gnome-chess.vala:2345 src/gnome-chess.vala:2409
+#: src/gnome-chess.vala:1323 src/gnome-chess.vala:1415
 msgid "All files"
-msgstr ""
+msgstr "Bütün fayllar"
 
-#: src/gnome-chess.vala:2380
+#: src/gnome-chess.vala:1355
+msgid "Save Error"
+msgstr "Saxlama xətası"
+
+#: src/gnome-chess.vala:1356
+#, c-format
+msgid "Failed to save game: %s"
+msgstr "Oyunu saxlamaq mümkün olmadı: %s"
+
+#: src/gnome-chess.vala:1396
 msgid "Save this game before loading another one?"
-msgstr ""
+msgstr "Başqasını yükləməzdən əvvəl bu oyun saxlanılsın?"
 
 #. Title of load game dialog
-#: src/gnome-chess.vala:2391
-#, fuzzy
+#: src/gnome-chess.vala:1404
 msgid "Load Chess Game"
-msgstr "Yeni oyun başlat"
+msgstr "Şahmat oyunu yüklə"
 
-#: src/gnome-chess.vala:2394
-#, fuzzy
-msgid "_Open"
-msgstr "Əməliyyat"
+#: src/preferences.vala:214
+msgctxt "chess-side"
+msgid "White Side"
+msgstr "Ağların tərəfi"
 
-#: src/gnome-chess.vala:2428
-#, fuzzy
-msgid "Failed to open game"
-msgstr "Oyunu həll et"
+#: src/preferences.vala:216
+msgctxt "chess-side"
+msgid "Black Side"
+msgstr "Qaraların tərəfi"
+
+#: src/preferences.vala:218
+msgctxt "chess-side"
+msgid "Human Side"
+msgstr "İnsanın tərəfi"
+
+#: src/preferences.vala:220
+msgctxt "chess-side"
+msgid "Current Player"
+msgstr "Cari oyunçu"
+
+#: src/preferences.vala:273
+msgctxt "chess-move-format"
+msgid "Human"
+msgstr "İnsan"
+
+#: src/preferences.vala:275
+msgctxt "chess-move-format"
+msgid "Standard Algebraic"
+msgstr "Standart cəbri"
+
+#: src/preferences.vala:277
+msgctxt "chess-move-format"
+msgid "Long Algebraic"
+msgstr "Uzun cəbri"
+
+#: src/preferences.vala:279
+msgctxt "chess-move-format"
+msgid "Figurine"
+msgstr "Fiqurlu"
+
+#: src/preferences.vala:330
+msgctxt "chess-piece-style"
+msgid "Simple"
+msgstr "Sadə"
+
+#: src/preferences.vala:332
+msgctxt "chess-piece-style"
+msgid "Fancy"
+msgstr "Bəzəkli"
+
+#: src/preferences.vala:376
+msgctxt "chess-player"
+msgid "White"
+msgstr "Ağ"
+
+#: src/preferences.vala:378
+msgctxt "chess-player"
+msgid "Black"
+msgstr "Qara"
+
+#: src/preferences.vala:380
+msgctxt "chess-player"
+msgid "Alternate"
+msgstr "Növbə ilə"
+
+#: src/preferences.vala:428
+msgctxt "difficulty"
+msgid "Easy"
+msgstr "Asan"
+
+#: src/preferences.vala:430
+msgctxt "difficulty"
+msgid "Normal"
+msgstr "Normal"
+
+#: src/preferences.vala:432
+msgctxt "difficulty"
+msgid "Hard"
+msgstr "Çətin"
+
+#: src/preferences.vala:479
+msgctxt "clock-type"
+msgid "Fischer"
+msgstr "Fişer"
+
+#: src/preferences.vala:481
+msgctxt "clock-type"
+msgid "Bronstein"
+msgstr "Bronşteyn"
+
+#: src/preferences.vala:524
+msgctxt "chess-opponent"
+msgid "Human"
+msgstr "İnsan"
